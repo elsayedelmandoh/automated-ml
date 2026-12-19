@@ -36,6 +36,8 @@ The AutoML model follows a structured workflow and provides a user-friendly inte
 
 [Hosting](https://automatedml-i6676wgyc7bvbz3tqj5gkh.streamlit.app/)
 
+Hugging Face: [automated_ml](https://huggingface.co/spaces/elsayedelmandoh/automated_ml) - the Space behind the demo.
+
 
 ## Requirements
 
